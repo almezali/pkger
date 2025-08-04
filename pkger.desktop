@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=PKGER
+Exec=/usr/bin/pkger
+Icon=/usr/share/icons/pkger.png
+Type=Application
+Categories=Utility;Application;
+Comment=A Pro Package Manager
+Name[en_US]=pkger.desktop

@@ -39,6 +39,8 @@ A modern, comprehensive package manager for Arch Linux with beautiful UI and loc
 ```bash
 # Required
 pip install PyQt5
+OR
+sudo pacman -S python-pyqt5
 
 # Optional (for AUR support)
 yay -S yay
@@ -48,7 +50,7 @@ yay -S yay
 
 ### From AUR (Recommended)
 ```bash
-yay -S pkger
+yay -S pkger-v
 ```
 
 ### Manual Installation
